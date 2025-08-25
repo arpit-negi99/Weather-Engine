@@ -1,0 +1,26 @@
+{
+  "city": "kotdwara",
+  "timestamp": "2025-08-25T14:11:30.519525",
+  "app_version": "Weather Engine with Analytics Dashboard v1.0",
+  "weather_data": {
+    "current_weather": {
+      "city": "kotdwara",
+      "country": "",
+      "description": "Rain, Partially cloudy",
+      "feels_like": 33,
+      "humidity": 73.52,
+      "pressure": 33932,
+      "source": "visual_crossing",
+      "sunrise": "05:49",
+      "sunset": "18:46",
+      "temperature": 29,
+      "timestamp": "2025-08-25 14:11:22",
+      "visibility": 24.1,
+      "wind_direction": 133.5,
+      "wind_speed": 17.6
+    },
+    "forecast_data": [],
+    "alerts_data": []
+  },
+  "units": "metric"
+}
